@@ -86,6 +86,3 @@ The trained model can predict future sales and profit based on historical patter
 - Scikit-learn
 
 ---
-## Team Members
-- Khant Parekh
-- Hitesh Afinwala
